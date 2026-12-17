@@ -42,11 +42,6 @@ Provides:	%{name}-devel = %{EVRD}
 %description -n	 %{devname}
 Development files (Headers etc.) for %{name}.
 
-%prep -a
-echo %{version} > .tarball-version
-sed -i -e 's,libtool,slibtool,g' autogen.sh
-NOCONFIGURE=1 ./autogen.sh
-
 #%files
 #%%doc AUTHORS COPYING.LESSER
 #%%{_mandir}/man1/plistutil.1*
