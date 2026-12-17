@@ -7,12 +7,12 @@
 
 Summary:	Library for manipulating Apple Binary and XML Property Lists
 Name:		libtatsu
-Version:	1.1.0
-Release:	%{?git:0.%{git}.}2
+Version:	1.1.1
+Release:	%{?git:0.%{git}.}1
 Group:		System/Libraries
 License:	LGPLv2.1
 Url:		https://www.libimobiledevice.org/
-Source0:	https://github.com/libimobiledevice/libtatsu/releases/download/%{version}/%{name}-%{version}.tar.gz
+Source0:	https://github.com/libimobiledevice/libtatsu/releases/download/%{version}/%{name}-%{version}.tar.bz2
 BuildRequires:	pkgconfig(libplist-2.0)
 BuildRequires:	pkgconfig(libcurl)
 BuildRequires:	slibtool
